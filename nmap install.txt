@@ -1,0 +1,4 @@
+winget install Microsoft.VCRedist.2013.x86
+winget install Microsoft.VCRedist.2013.x64
+
+winget install Insecure.Nmap
