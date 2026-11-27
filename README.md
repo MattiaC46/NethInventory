@@ -4,9 +4,6 @@ Scanner di rete con dashboard web e inventario dei dispositivi. Trova tutto quel
 
 È un unico file Python, senza librerie da installare: lo scarichi, lo avvii e si apre la dashboard nel browser.
 
-<!-- Aggiungi uno screenshot della dashboard in docs/screenshot.png -->
-![Dashboard di NetInventory](Screenshot 2026-11-27 095738.png)
-
 ## Funzionalità
 
 - **Scansione veloce** della rete con ping, porte TCP comuni e tabella ARP. Una /24 tipica si scansiona in meno di un minuto.
